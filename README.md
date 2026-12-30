@@ -17,4 +17,4 @@ I'm fascinated by the stories hidden in landscapes, from archaeological sites on
 
 Building a portfolio at the intersection of archaeology, Earth observation and technology, one discovery at a time.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Kaggle](https://www.kaggle.com/fallonakerson) · [Esri Community](https://community.esri.com/en/profile/1014303/Fallon_Akerson)
