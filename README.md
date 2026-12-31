@@ -1,27 +1,44 @@
-# Hello, I'm Fallon! 🌙
+# Fallon Akerson
 
-**Archaeologist · Geospatial explorer · Digital heritage enthusiast**
+**Archaeologist | Cultural Resource Management · Geospatial Analysis · Digital Heritage**
 
 *Mapping the past, exploring the future.*
 
-I'm fascinated by the stories hidden in landscapes, from archaeological sites on the ground to patterns visible from orbit. My field and laboratory experience spans the United States and Saudi Arabia, including cultural resource management, excavation, construction monitoring, heritage conservation and technical report writing.
+Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs and remote terrestrial survey in northwestern Saudi Arabia.
 
-### 🧭 Where curiosity takes me
+[LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
-- Satellite imagery, remote sensing and GIS
-- Archaeological survey and digital heritage documentation
-- Spatial data quality, mapping and field verification
-- Archaeological technical reports, research synthesis and regulatory documentation
-- Learning Python and exploring reproducible geospatial workflows
+---
 
-### ✨ Currently exploring
+## Selected geospatial research
 
-Building a [geospatial research portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) at the intersection of archaeology, Earth observation and technology.
+[![NEOM satellite imagery spanning four dates, 2020–2026](https://raw.githubusercontent.com/akersonf-gif/geospatial-research-portfolio/main/neom-the-line/outputs/neom_timeline.jpg)](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-the-line)
 
-### Research and writing
+**[NEOM: The Line in Four Frames](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-the-line)** — Four-date Sentinel-2 imagery, change interpretation and reproducible Python.
 
-- Co-authored cultural resource inventory and monitoring reports in Utah; prepared a Phase I archaeological report draft for a New Jersey development.
-- Co-authored a [2018 Great Basin Anthropological Conference poster abstract](https://greatbasinanthropologicalassociation.org/wp-content/uploads/2018/10/GBAC_2018_FINAL_PROGRAM.pdf#page=33) on lithic reduction and biface manufacture in Grass Valley, Nevada.
-- Conducted [University of Utah UROP research](https://uuac.utah.edu/opportunities/index.php) on pottery distribution in Bears Ears (2019).
+| Project | Methods and subject |
+|---|---|
+| [Lake Gilbert](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/lake-gilbert) | USGS elevation data, connected paleolake modeling and terrain analysis |
+| [The Stone Signature](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/uttr-geochemistry) | Published lithic geochemistry, exploratory statistics and data visualization |
+| [Desert Archives](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/edwards-sanborn) | QGIS terrain analysis and archaeological mitigation evidence |
+| [Beneath the Souq](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/alula-old-town) | Public street geometry and surface context for heritage documentation |
+| [NEOM Archaeological Evidence Atlas](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-evidence-atlas) | Published archaeological evidence, relational data modeling and source validation |
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Kaggle](https://www.kaggle.com/fallonakerson) · [Esri Community](https://community.esri.com/en/profile/1014303/Fallon_Akerson)
+These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
+
+## Fieldwork and technical strengths
+
+- **Archaeological investigation:** stratigraphic excavation, pedestrian survey, shovel testing, artifact provenience, lithic documentation and laboratory processing.
+- **Cultural resource management:** construction monitoring, heritage impact assessment, regulatory documentation, and coordination with Tribal monitors and local communities.
+- **Digital archaeology:** ArcGIS, Survey123, GPS and total-station recording, imagery-supported survey and field validation of machine-learning detections.
+- **Continuing technical development:** QGIS, Python, SQL, remote sensing and reproducible public-data analysis.
+
+## Research and technical writing
+
+- Co-authored a [2018 Great Basin Anthropological Conference poster](https://greatbasinanthropologicalassociation.org/wp-content/uploads/2018/10/GBAC_2018_FINAL_PROGRAM.pdf#page=33) on biface manufacture and lithic reduction, connected to two Grass Valley excavation seasons in 2018 and 2019.
+- Conducted [University of Utah undergraduate research](https://uuac.utah.edu/opportunities/index.php) on pottery distribution within Bears Ears.
+- Co-authored cultural resource inventory and monitoring reports in Utah, and prepared a Phase I archaeological report draft in New Jersey.
+
+---
+
+*Currently exploring the intersection of archaeology, Earth observation and data science.*
