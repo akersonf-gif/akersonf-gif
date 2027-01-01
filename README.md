@@ -4,7 +4,7 @@
 
 *Mapping the past, exploring the future.*
 
-Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs, remote terrestrial survey and heritage-led tourism projects in Saudi Arabia. 
+My work connects archaeological field investigation, heritage protection, and modern infrastructure development from remote terrestrial survey to heritage-led tourism projects.
 
 [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
