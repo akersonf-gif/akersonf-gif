@@ -4,7 +4,7 @@
 
 *Mapping the past, exploring the future.*
 
-Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs and remote terrestrial survey in northwestern Saudi Arabia.
+Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs, remote terrestrial survey and heritage-led tourism projects in Saudi Arabia. The [Royal Commission for AlUla’s 2023 annual report](https://www.rcu.gov.sa/getmedia/b721eea8-91ad-4649-b1f0-786750166797/RCU-Annual-Report-2023-EN-Public.pdf#page=21) documents the wider Old Town infrastructure program, Hegra Gateway, Wadi AlFann and Local Building Materials Strategy.
 
 [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
@@ -36,7 +36,7 @@ These independent, AI-assisted learning studies use public data or published res
 ## Research and technical writing
 
 - Co-authored a [2018 Great Basin Anthropological Conference poster](https://greatbasinanthropologicalassociation.org/wp-content/uploads/2018/10/GBAC_2018_FINAL_PROGRAM.pdf#page=33) on biface manufacture and lithic reduction, connected to two Grass Valley excavation seasons in 2018 and 2019.
-- Conducted [University of Utah undergraduate research](https://uuac.utah.edu/opportunities/index.php) on pottery distribution within Bears Ears.
+- Conducted [University of Utah funded undergraduate research](https://uuac.utah.edu/opportunities/index.php) on pottery distribution within Bears Ears, with prior academic R/R Markdown and data visualization experience. [University research profile (2019)](https://anthro.utah.edu/_resources/documents/department_newsletters/anthro_newsletter_2019.pdf#page=9).
 - Co-authored cultural resource inventory and monitoring reports in Utah, and prepared a Phase I archaeological report draft in New Jersey.
 
 ---
