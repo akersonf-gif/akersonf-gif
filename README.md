@@ -4,7 +4,7 @@
 
 *Mapping the past, exploring the future.*
 
-Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs, remote terrestrial survey and heritage-led tourism projects in Saudi Arabia. The [Royal Commission for AlUla’s 2023 annual report](https://www.rcu.gov.sa/getmedia/b721eea8-91ad-4649-b1f0-786750166797/RCU-Annual-Report-2023-EN-Public.pdf#page=21) documents the wider Old Town infrastructure program, Hegra Gateway, Wadi AlFann and Local Building Materials Strategy.
+Field archaeologist with laboratory and technical report writing experience across the United States and Saudi Arabia. My work connects archaeological investigation, heritage protection and modern infrastructure development, from Paleoindian excavations in Nevada to Nabataean tombs, remote terrestrial survey and heritage-led tourism projects in Saudi Arabia. 
 
 [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
