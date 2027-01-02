@@ -24,7 +24,7 @@ My work connects archaeological field investigation, cultural resource managemen
 | [Time Within Earth Mortar](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-mudbrick-chronology/README.md) | Published radiocarbon chronology and material comparison |
 | [NEOM Archaeological Evidence Atlas](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-evidence-atlas/README.md) | Published archaeological evidence, relational data modeling and source validation |
 
-The full [research portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio#readme) contains eleven selected projects, each with source documentation and interpretation limits. Archived studies remain available there. These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
+The full [research portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio#readme) contains ten selected projects, each with source documentation and interpretation limits. Archived studies remain available there. These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
 
 ## Fieldwork and technical strengths
 
