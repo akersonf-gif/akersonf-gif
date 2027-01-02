@@ -4,7 +4,7 @@
 
 *Mapping the past, exploring the future.*
 
-My work connects archaeological field investigation, heritage protection, and modern infrastructure development from remote terrestrial survey to heritage-led tourism projects.
+My work connects archaeological field investigation, cultural resource management, heritage tourism development and major infrastructure, from remote terrestrial surveys to renewable-energy construction monitoring.
 
 [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
@@ -12,19 +12,19 @@ My work connects archaeological field investigation, heritage protection, and mo
 
 ## Selected geospatial research
 
-[![NEOM satellite imagery spanning four dates, 2020–2026](https://raw.githubusercontent.com/akersonf-gif/geospatial-research-portfolio/main/neom-the-line/outputs/neom_timeline.jpg)](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-the-line)
+[![NEOM satellite imagery spanning four dates, 2020–2026](https://raw.githubusercontent.com/akersonf-gif/geospatial-research-portfolio/main/neom-the-line/outputs/neom_timeline.jpg)](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-the-line/README.md)
 
-**[NEOM: The Line in Four Frames](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-the-line)** — Four-date Sentinel-2 imagery, change interpretation and reproducible Python.
+**[NEOM: The Line in Four Frames](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-the-line/README.md)** — Four-date Sentinel-2 imagery, change interpretation and reproducible Python.
 
 | Project | Methods and subject |
 |---|---|
-| [Lake Gilbert](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/lake-gilbert) | USGS elevation data, connected paleolake modeling and terrain analysis |
-| [The Stone Signature](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/uttr-geochemistry) | Published lithic geochemistry, exploratory statistics and data visualization |
-| [Desert Archives](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/edwards-sanborn) | QGIS terrain analysis and archaeological mitigation evidence |
-| [Beneath the Souq](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/alula-old-town) | Public street geometry and surface context for heritage documentation |
-| [NEOM Archaeological Evidence Atlas](https://github.com/akersonf-gif/geospatial-research-portfolio/tree/main/neom-evidence-atlas) | Published archaeological evidence, relational data modeling and source validation |
+| [Lake Gilbert](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/lake-gilbert/README.md) | USGS elevation data, connected paleolake modeling and terrain analysis |
+| [AlUla’s Paleolithic Toolmakers](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-lithic-evidence/README.md) | Published Site 3 heritage impact evidence and diagnostic lithics |
+| [Before the Panels: Bissell Basin Archaeology](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/edwards-sanborn/README.md) | QGIS terrain analysis and archaeological mitigation evidence |
+| [Time Within Earth Mortar](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-mudbrick-chronology/README.md) | Published radiocarbon chronology and material comparison |
+| [NEOM Archaeological Evidence Atlas](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-evidence-atlas/README.md) | Published archaeological evidence, relational data modeling and source validation |
 
-These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
+The full [research portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio#readme) contains eleven selected projects, each with source documentation and interpretation limits. Archived studies remain available there. These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
 
 ## Fieldwork and technical strengths
 
