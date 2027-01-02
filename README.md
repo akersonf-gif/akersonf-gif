@@ -6,7 +6,7 @@
 
 My work connects archaeological field investigation, cultural resource management, heritage tourism development and major infrastructure, from remote terrestrial surveys to renewable-energy construction monitoring.
 
-[LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
+[Professional Portfolio](https://fallon-akerson-heritage-portfolio.tangyrhino65536.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Geospatial Research Portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio) · [Kaggle](https://www.kaggle.com/fallonakerson)
 
 ---
 
