@@ -10,6 +10,14 @@ My work connects archaeological field investigation, cultural resource managemen
 
 ---
 
+## Original University Research
+
+[Academic research record (2018–2020)](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/original-university-research/README.md) — original undergraduate research, separate from the later AI-assisted portfolio.
+
+- **2020:** Great Basin climate proxies, co-authored with Paul E. Allgaier Jr.; 60 years of temperature and precipitation across four stations, Kolmogorov–Smirnov tests.
+- **2019:** Bears Ears pottery distribution (UROP, with Blake Vernon); separate Megadroughts assistantship; Great Basin paleoenvironment literature review.
+- **2018:** *Meat Consumption on Rich Neck Plantation*, single-author study of archaeological and historical faunal assemblages with logistic regression/GLM; co-authored Great Basin Anthropological Conference poster on biface manufacture and lithic reduction.
+
 ## Selected geospatial research
 
 [![NEOM satellite imagery spanning four dates, 2020–2026](https://raw.githubusercontent.com/akersonf-gif/geospatial-research-portfolio/main/neom-the-line/outputs/neom_timeline.jpg)](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-the-line/README.md)
