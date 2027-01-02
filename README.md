@@ -29,7 +29,7 @@ My work connects archaeological field investigation, cultural resource managemen
 | [Lake Gilbert](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/lake-gilbert/README.md) | USGS elevation data, connected paleolake modeling and terrain analysis |
 | [AlUla’s Paleolithic Toolmakers](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-lithic-evidence/README.md) | Published Site 3 heritage impact evidence and diagnostic lithics |
 | [Before the Panels: Bissell Basin Archaeology](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/edwards-sanborn/README.md) | QGIS terrain analysis and archaeological mitigation evidence |
-| [Time Within Earth Mortar](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-mudbrick-chronology/README.md) | Published radiocarbon chronology and material comparison |
+| [Dating AlUla’s Mudbrick Architecture](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/alula-mudbrick-chronology/README.md) | Published radiocarbon chronology and material comparison |
 | [NEOM Archaeological Evidence Atlas](https://github.com/akersonf-gif/geospatial-research-portfolio/blob/main/neom-evidence-atlas/README.md) | Published archaeological evidence, relational data modeling and source validation |
 
 The full [research portfolio](https://github.com/akersonf-gif/geospatial-research-portfolio#readme) contains ten selected projects, each with source documentation and interpretation limits. Archived studies remain available there. These independent, AI-assisted learning studies use public data or published research. They are not employer deliverables or claims of personal authorship of the underlying scientific work.
